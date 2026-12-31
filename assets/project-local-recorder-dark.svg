@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 156" width="900" height="156" role="img" aria-label="Featured project: local-recorder">
+  <defs>
+    <linearGradient id="iconPlate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#222836"/>
+      <stop offset="100%" stop-color="#11151e"/>
+    </linearGradient>
+    <radialGradient id="iconDot" cx="38%" cy="34%" r="65%">
+      <stop offset="0%" stop-color="#ff9977"/>
+      <stop offset="48%" stop-color="#ff4d45"/>
+      <stop offset="100%" stop-color="#d92626"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="155" rx="14" fill="#11161f" stroke="#263042" stroke-width="1"/>
+
+  <text x="24" y="32" fill="#f0b86c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.0">SMALL TOOL I BUILT</text>
+  <text x="876" y="32" text-anchor="end" fill="#8294ab" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.6">CLICK TO OPEN REPOSITORY →</text>
+
+  <!-- Mini vector REC squircle icon -->
+  <g transform="translate(24, 48)">
+    <rect x="0" y="0" width="52" height="52" rx="13" fill="url(#iconPlate)" stroke="#f0c27b" stroke-width="2"/>
+    <path d="M13 20 V14 Q13 13 14 13 H20 M39 20 V14 Q39 13 38 13 H32 M13 32 V38 Q13 39 14 39 H20 M39 32 V38 Q39 39 38 39 H32" fill="none" stroke="#f5ead6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>
+    <circle cx="26" cy="26" r="9.5" fill="url(#iconDot)"/>
+  </g>
+
+  <text x="92" y="68" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700">local-recorder</text>
+  <rect x="234" y="50" width="144" height="22" rx="11" fill="rgba(240, 184, 108, 0.11)" stroke="rgba(240, 184, 108, 0.36)" stroke-width="1"/>
+  <text x="306" y="65" text-anchor="middle" fill="#f0b86c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600">~46 KB · 100% OFFLINE</text>
+
+  <text x="92" y="94" fill="#a3b3c6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">One-click screen, tab &amp; audio recorder extension — seekable MP4/WebM, drag-out files, live audio meter &amp; PNG snap.</text>
+
+  <line x1="24" y1="114" x2="876" y2="114" stroke="#263042" stroke-width="1" opacity="0.6"/>
+  <text x="24" y="137" fill="#8294ab" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Chrome · Edge · Brave · Arc · Firefox   ·   Zero Dependencies   ·   CSP connect-src: none   ·   MIT</text>
+</svg>

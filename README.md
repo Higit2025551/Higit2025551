@@ -28,6 +28,16 @@ In the meantime, I like wandering into small, actively maintained open-source re
 
 <br/>
 
+<a href="https://github.com/Higit2025551/local-recorder">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-local-recorder-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-local-recorder-light.svg">
+    <img alt="local-recorder — ~46 KB 100% offline browser recorder extension" src="./assets/project-local-recorder-dark.svg" width="100%">
+  </picture>
+</a>
+
+<br/>
+
 > **Visiting from a PR I opened on your repo?**  
 > Zero pressure at all. If a patch doesn't match your style, needs a tweak, or you'd rather handle it yourself, feel free to cherry-pick a line or close it straight away — totally fine, and glad our paths crossed.
 
