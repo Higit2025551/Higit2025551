@@ -32,7 +32,7 @@ In the meantime, I like wandering into small, actively maintained open-source re
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/project-local-recorder-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/project-local-recorder-light.svg">
-    <img alt="local-recorder — ~46 KB 100% offline browser recorder extension" src="./assets/project-local-recorder-dark.svg" width="100%">
+    <img alt="local-recorder — ~36 KB 100% offline browser recorder extension" src="./assets/project-local-recorder-dark.svg" width="100%">
   </picture>
 </a>
 
