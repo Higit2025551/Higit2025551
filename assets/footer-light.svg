@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 54" width="900" height="54" role="img" aria-label="still drifting, still learning, still happy to help">
+  <defs>
+    <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d8e0ea" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#b86b18" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#d8e0ea" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .dot { animation: glow 3.6s ease-in-out infinite; }
+    @keyframes glow { 0%,100% { opacity: 0.95; } 50% { opacity: 0.35; } }
+  </style>
+  <line x1="60" y1="14" x2="840" y2="14" stroke="url(#fLine)" stroke-width="1"/>
+  <circle class="dot" cx="450" cy="14" r="3" fill="#b86b18"/>
+  <text x="450" y="40" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.2">still drifting  ·  still learning  ·  still happy to help</text>
+</svg>
